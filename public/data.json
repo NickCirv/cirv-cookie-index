@@ -1,9 +1,9 @@
 {
-  "updated": "2026-11-16",
+  "updated": "2026-11-23",
   "mode": "named",
   "count": 45,
   "license": "CC-BY-4.0",
-  "cite": "Cirv Cookie and Consent Index (Cirvgreen), https://cookies.cirvgreen.com, accessed 2026-11-16",
+  "cite": "Cirv Cookie and Consent Index (Cirvgreen), https://cookies.cirvgreen.com, accessed 2026-11-23",
   "source": "https://cookies.cirvgreen.com",
   "sites": [
     {
@@ -15,7 +15,7 @@
       "passes": 3,
       "top_issue": null,
       "error_code": null,
-      "scanned_at": 1794837822177
+      "scanned_at": 1795451653538
     },
     {
       "domain": "asambeauty.com",
@@ -26,7 +26,7 @@
       "passes": 3,
       "top_issue": null,
       "error_code": null,
-      "scanned_at": 1794837804012
+      "scanned_at": 1795451633269
     },
     {
       "domain": "avocadostore.de",
@@ -37,7 +37,7 @@
       "passes": 3,
       "top_issue": null,
       "error_code": null,
-      "scanned_at": 1794837800789
+      "scanned_at": 1795451632720
     },
     {
       "domain": "bangerhead.com",
@@ -48,7 +48,7 @@
       "passes": 3,
       "top_issue": null,
       "error_code": null,
-      "scanned_at": 1794837819989
+      "scanned_at": 1795451651831
     },
     {
       "domain": "baur.de",
@@ -59,7 +59,7 @@
       "passes": 3,
       "top_issue": null,
       "error_code": null,
-      "scanned_at": 1794837794441
+      "scanned_at": 1795451626788
     },
     {
       "domain": "bonprix.de",
@@ -70,7 +70,7 @@
       "passes": 3,
       "top_issue": null,
       "error_code": null,
-      "scanned_at": 1794837794441
+      "scanned_at": 1795451626788
     },
     {
       "domain": "boohoo.com",
@@ -81,7 +81,7 @@
       "passes": 3,
       "top_issue": null,
       "error_code": null,
-      "scanned_at": 1794837821319
+      "scanned_at": 1795451653006
     },
     {
       "domain": "bottegaverde.it",
@@ -92,7 +92,7 @@
       "passes": 3,
       "top_issue": null,
       "error_code": null,
-      "scanned_at": 1794837814258
+      "scanned_at": 1795451646495
     },
     {
       "domain": "breuninger.com",
@@ -103,7 +103,7 @@
       "passes": 3,
       "top_issue": null,
       "error_code": null,
-      "scanned_at": 1794837798423
+      "scanned_at": 1795451630696
     },
     {
       "domain": "charlottetilbury.com",
@@ -114,7 +114,7 @@
       "passes": 3,
       "top_issue": null,
       "error_code": null,
-      "scanned_at": 1794837821160
+      "scanned_at": 1795451652786
     },
     {
       "domain": "cultbeauty.co.uk",
@@ -125,7 +125,7 @@
       "passes": 3,
       "top_issue": null,
       "error_code": null,
-      "scanned_at": 1794837820815
+      "scanned_at": 1795451652483
     },
     {
       "domain": "ellos.se",
@@ -136,7 +136,7 @@
       "passes": 3,
       "top_issue": null,
       "error_code": null,
-      "scanned_at": 1794837819403
+      "scanned_at": 1795451650769
     },
     {
       "domain": "flaconi.de",
@@ -147,7 +147,7 @@
       "passes": 3,
       "top_issue": null,
       "error_code": null,
-      "scanned_at": 1794837794440
+      "scanned_at": 1795451626787
     },
     {
       "domain": "gymshark.com",
@@ -158,7 +158,7 @@
       "passes": 3,
       "top_issue": null,
       "error_code": null,
-      "scanned_at": 1794837820958
+      "scanned_at": 1795451652779
     },
     {
       "domain": "juniqe.com",
@@ -169,7 +169,7 @@
       "passes": 3,
       "top_issue": null,
       "error_code": null,
-      "scanned_at": 1794837804830
+      "scanned_at": 1795451635258
     },
     {
       "domain": "lookfantastic.com",
@@ -180,7 +180,7 @@
       "passes": 3,
       "top_issue": null,
       "error_code": null,
-      "scanned_at": 1794837820533
+      "scanned_at": 1795451652351
     },
     {
       "domain": "manufactum.de",
@@ -191,7 +191,7 @@
       "passes": 3,
       "top_issue": null,
       "error_code": null,
-      "scanned_at": 1794837800557
+      "scanned_at": 1795451632553
     },
     {
       "domain": "mytoys.de",
@@ -202,7 +202,7 @@
       "passes": 3,
       "top_issue": null,
       "error_code": null,
-      "scanned_at": 1794837804213
+      "scanned_at": 1795451633837
     },
     {
       "domain": "na-kd.com",
@@ -213,7 +213,7 @@
       "passes": 3,
       "top_issue": null,
       "error_code": null,
-      "scanned_at": 1794837819518
+      "scanned_at": 1795451650793
     },
     {
       "domain": "nocibe.fr",
@@ -224,7 +224,7 @@
       "passes": 3,
       "top_issue": null,
       "error_code": null,
-      "scanned_at": 1794837807482
+      "scanned_at": 1795451636793
     },
     {
       "domain": "privalia.com",
@@ -235,7 +235,7 @@
       "passes": 3,
       "top_issue": null,
       "error_code": null,
-      "scanned_at": 1794837815609
+      "scanned_at": 1795451647794
     },
     {
       "domain": "spartoo.com",
@@ -246,7 +246,7 @@
       "passes": 3,
       "top_issue": null,
       "error_code": null,
-      "scanned_at": 1794837806870
+      "scanned_at": 1795451636068
     },
     {
       "domain": "tchibo.de",
@@ -257,7 +257,7 @@
       "passes": 3,
       "top_issue": null,
       "error_code": null,
-      "scanned_at": 1794837794441
+      "scanned_at": 1795451626788
     },
     {
       "domain": "zalando.de",
@@ -268,7 +268,7 @@
       "passes": 3,
       "top_issue": null,
       "error_code": null,
-      "scanned_at": 1794837821605
+      "scanned_at": 1795451653180
     },
     {
       "domain": "bergfreunde.de",
@@ -279,7 +279,7 @@
       "passes": 2,
       "top_issue": "Cookie notice",
       "error_code": null,
-      "scanned_at": 1794837804038
+      "scanned_at": 1795451633393
     },
     {
       "domain": "fonq.nl",
@@ -290,7 +290,7 @@
       "passes": 2,
       "top_issue": "Cookie notice",
       "error_code": null,
-      "scanned_at": 1794837811670
+      "scanned_at": 1795451643394
     },
     {
       "domain": "home24.de",
@@ -301,7 +301,7 @@
       "passes": 2,
       "top_issue": "Cookie notice",
       "error_code": null,
-      "scanned_at": 1794837796470
+      "scanned_at": 1795451629051
     },
     {
       "domain": "laredoute.fr",
@@ -312,7 +312,7 @@
       "passes": 2,
       "top_issue": "Cookie notice",
       "error_code": null,
-      "scanned_at": 1794837805904
+      "scanned_at": 1795451635267
     },
     {
       "domain": "notino.de",
@@ -323,7 +323,7 @@
       "passes": 2,
       "top_issue": "Cookie notice",
       "error_code": null,
-      "scanned_at": 1794837794436
+      "scanned_at": 1795451626783
     },
     {
       "domain": "reuter.de",
@@ -334,7 +334,7 @@
       "passes": 2,
       "top_issue": "Cookie notice",
       "error_code": null,
-      "scanned_at": 1794837795956
+      "scanned_at": 1795451628082
     },
     {
       "domain": "sezane.com",
@@ -345,7 +345,7 @@
       "passes": 2,
       "top_issue": "Cookie notice",
       "error_code": null,
-      "scanned_at": 1794837807188
+      "scanned_at": 1795451636403
     },
     {
       "domain": "smallable.com",
@@ -356,7 +356,7 @@
       "passes": 2,
       "top_issue": "Cookie notice",
       "error_code": null,
-      "scanned_at": 1794837809358
+      "scanned_at": 1795451638040
     },
     {
       "domain": "eobuwie.pl",
@@ -367,7 +367,7 @@
       "passes": 1,
       "top_issue": "Consent platform",
       "error_code": null,
-      "scanned_at": 1794837817599
+      "scanned_at": 1795451649199
     },
     {
       "domain": "fahrrad.de",
@@ -378,7 +378,7 @@
       "passes": 1,
       "top_issue": "Consent platform",
       "error_code": null,
-      "scanned_at": 1794837797430
+      "scanned_at": 1795451629862
     },
     {
       "domain": "modivo.pl",
@@ -389,7 +389,7 @@
       "passes": 1,
       "top_issue": "Consent platform",
       "error_code": null,
-      "scanned_at": 1794837816900
+      "scanned_at": 1795451648599
     },
     {
       "domain": "naturitas.es",
@@ -400,7 +400,7 @@
       "passes": 1,
       "top_issue": "Consent platform",
       "error_code": null,
-      "scanned_at": 1794837814643
+      "scanned_at": 1795451646689
     },
     {
       "domain": "omoda.nl",
@@ -411,7 +411,7 @@
       "passes": 1,
       "top_issue": "Consent platform",
       "error_code": null,
-      "scanned_at": 1794837811587
+      "scanned_at": 1795451642385
     },
     {
       "domain": "sarenza.com",
@@ -422,7 +422,7 @@
       "passes": 1,
       "top_issue": "Consent platform",
       "error_code": null,
-      "scanned_at": 1794837806749
+      "scanned_at": 1795451636051
     },
     {
       "domain": "yoox.com",
@@ -433,7 +433,7 @@
       "passes": 1,
       "top_issue": "Consent platform",
       "error_code": null,
-      "scanned_at": 1794837813766
+      "scanned_at": 1795451645496
     },
     {
       "domain": "answear.com",
@@ -444,7 +444,7 @@
       "passes": 0,
       "top_issue": "Consent platform",
       "error_code": null,
-      "scanned_at": 1794837817772
+      "scanned_at": 1795451649859
     },
     {
       "domain": "hawkersco.com",
@@ -455,7 +455,7 @@
       "passes": 0,
       "top_issue": "Consent platform",
       "error_code": null,
-      "scanned_at": 1794837815232
+      "scanned_at": 1795451646939
     },
     {
       "domain": "maisonsdumonde.com",
@@ -466,7 +466,7 @@
       "passes": 0,
       "top_issue": "Consent platform",
       "error_code": null,
-      "scanned_at": 1794837809282
+      "scanned_at": 1795451637594
     },
     {
       "domain": "royaldesign.com",
@@ -477,7 +477,7 @@
       "passes": 0,
       "top_issue": "Consent platform",
       "error_code": null,
-      "scanned_at": 1794837819923
+      "scanned_at": 1795451651670
     },
     {
       "domain": "scalperscompany.com",
@@ -488,7 +488,7 @@
       "passes": 0,
       "top_issue": "Consent platform",
       "error_code": null,
-      "scanned_at": 1794837815271
+      "scanned_at": 1795451646942
     },
     {
       "domain": "simonlevelt.nl",
@@ -499,7 +499,7 @@
       "passes": 0,
       "top_issue": "Consent platform",
       "error_code": null,
-      "scanned_at": 1794837813263
+      "scanned_at": 1795451644414
     },
     {
       "domain": "alltricks.fr",
@@ -510,7 +510,7 @@
       "passes": null,
       "top_issue": null,
       "error_code": "blocked_403",
-      "scanned_at": 1794837810336
+      "scanned_at": 1795451639699
     },
     {
       "domain": "babyshop.com",
@@ -521,7 +521,7 @@
       "passes": null,
       "top_issue": null,
       "error_code": "blocked_403",
-      "scanned_at": 1794837819826
+      "scanned_at": 1795451650823
     },
     {
       "domain": "cdiscount.com",
@@ -532,7 +532,7 @@
       "passes": null,
       "top_issue": null,
       "error_code": "blocked_403",
-      "scanned_at": 1794837810432
+      "scanned_at": 1795451640555
     },
     {
       "domain": "eataly.com",
@@ -543,7 +543,7 @@
       "passes": null,
       "top_issue": null,
       "error_code": "blocked_403",
-      "scanned_at": 1794837813971
+      "scanned_at": 1795451646439
     },
     {
       "domain": "fnac.com",
@@ -554,7 +554,7 @@
       "passes": null,
       "top_issue": null,
       "error_code": "blocked_403",
-      "scanned_at": 1794837822323
+      "scanned_at": 1795451653670
     },
     {
       "domain": "hema.nl",
@@ -565,7 +565,7 @@
       "passes": null,
       "top_issue": null,
       "error_code": "blocked_403",
-      "scanned_at": 1794837811597
+      "scanned_at": 1795451642563
     },
     {
       "domain": "luisaviaroma.com",
@@ -576,7 +576,7 @@
       "passes": null,
       "top_issue": null,
       "error_code": "blocked_403",
-      "scanned_at": 1794837813935
+      "scanned_at": 1795451645847
     },
     {
       "domain": "made-in-design.com",
@@ -587,7 +587,7 @@
       "passes": null,
       "top_issue": null,
       "error_code": "network",
-      "scanned_at": 1794837810016
+      "scanned_at": 1795451639490
     },
     {
       "domain": "nelly.com",
@@ -598,7 +598,7 @@
       "passes": null,
       "top_issue": null,
       "error_code": "blocked_403",
-      "scanned_at": 1794837819268
+      "scanned_at": 1795451650309
     },
     {
       "domain": "perfumeriasprimor.com",
@@ -609,7 +609,7 @@
       "passes": null,
       "top_issue": null,
       "error_code": "dns",
-      "scanned_at": 1794837816169
+      "scanned_at": 1795451648373
     },
     {
       "domain": "wehkamp.nl",
@@ -620,7 +620,7 @@
       "passes": null,
       "top_issue": null,
       "error_code": "blocked_403",
-      "scanned_at": 1794837810845
+      "scanned_at": 1795451641911
     },
     {
       "domain": "x-kom.pl",
@@ -631,7 +631,7 @@
       "passes": null,
       "top_issue": null,
       "error_code": "blocked_403",
-      "scanned_at": 1794837818987
+      "scanned_at": 1795451650260
     }
   ]
 }
